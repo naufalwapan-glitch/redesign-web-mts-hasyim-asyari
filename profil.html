@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Madrasah — MTs NU Hasyim Asy'ari Gempol | Modern Academic Heritage</title>
+  <meta name="description" content="Profil resmi MTs NU Hasyim Asy'ari Gempol, Pasuruan: sejarah pendirian sejak 1983, identitas lembaga, data peserta didik, lingkungan belajar, dan layanan informasi PPDB." />
+
+  <!-- Google Fonts: Lora & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN & UI Guide Design Tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: '#0F5132',
+              hover: '#0A3622',
+              active: '#062315',
+              soft: '#ECF7F1',
+            },
+            secondary: {
+              DEFAULT: '#1E4E5F',
+              hover: '#163B48',
+              soft: '#EEF5F7',
+            },
+            accent: {
+              DEFAULT: '#D97706',
+              hover: '#B45309',
+              soft: '#FEF3C7',
+            },
+            background: '#F8FAF8',
+            surface: '#FFFFFF',
+            border: '#DCE4DF',
+            ink: {
+              primary: '#111C17',
+              muted: '#4B5E54',
+              disabled: '#8FA197',
+            },
+            status: {
+              success: '#15803D',
+              'success-soft': '#DCFCE7',
+              warning: '#B45309',
+              error: '#DC2626',
+              'error-soft': '#FEF2F2',
+            },
+          },
+          fontFamily: {
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            card: '0 2px 6px rgba(17, 28, 23, 0.05), 0 8px 24px -4px rgba(17, 28, 23, 0.06)',
+            'focus-primary': '0 0 0 3px rgba(15, 81, 50, 0.25)',
+            'focus-error': '0 0 0 3px rgba(220, 38, 38, 0.20)',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-background text-ink-primary font-sans antialiased overflow-x-hidden selection:bg-primary-soft selection:text-primary">
+
+  <!-- TOP UTILITY BAR (#0A3622) -->
+  <div class="bg-primary-hover text-primary-soft border-b border-white/10">
+    <div class="max-w-[1200px] mx-auto px-4 lg:px-0 h-9 lg:h-10 flex items-center justify-between text-xs">
+      <div class="flex items-center justify-between lg:justify-start w-full lg:w-auto gap-4 lg:gap-6">
+        <a href="https://wa.me/6285331018090" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+          <svg class="w-3.5 h-3.5 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span><span class="hidden sm:inline">WA: </span>0853-3101-8090</span>
+        </a>
+        <a href="mailto:info@mtshasta.sch.id" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+          <svg class="w-3.5 h-3.5 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+          </svg>
+          <span>info@mtshasta.sch.id</span>
+        </a>
+      </div>
+      <div class="hidden md:flex items-center gap-1.5 text-primary-soft/90">
+        <svg class="w-3.5 h-3.5 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+        </svg>
+        <span>Jl. Akses Tol 60 A, Gempol, Pasuruan</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVBAR (#FFFFFF, "Profil" Aktif) -->
+  <header id="main-header" class="sticky top-0 z-40 bg-surface/95 backdrop-blur-md border-b border-border shadow-card">
+    <nav class="max-w-[1200px] mx-auto px-4 lg:px-0 h-[68px] lg:h-20 flex items-center justify-between gap-4" aria-label="Navigasi Utama">
+      <!-- Logo MTs NU Hasyim Asy'ari -> index.html -->
+      <a href="index.html" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg">
+        <div class="w-10 h-10 lg:w-11 lg:h-11 rounded-[10px] bg-primary flex items-center justify-center shrink-0 group-hover:bg-primary-hover transition-colors">
+          <svg class="w-6 h-6 lg:w-7 lg:h-7" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M14 2l3.1 4.1 5.1-.3.3 5.1L26.6 14l-4.1 3.1.3 5.1-5.1.3L14 26.6l-3.1-4.1-5.1.3-.3-5.1L1.4 14l4.1-3.1-.3-5.1 5.1-.3L14 2z" stroke="#D97706" stroke-width="1.6" fill="#0F5132"/>
+            <path d="M8.5 10.5c2 0 4 .7 5.5 2 1.5-1.3 3.5-2 5.5-2v8c-2 0-4 .7-5.5 2-1.5-1.3-3.5-2-5.5-2v-8z" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-serif font-bold text-base lg:text-[18px] leading-tight text-ink-primary">MTs NU Hasyim Asy'ari</span>
+          <span class="text-[11px] font-medium text-ink-muted leading-tight">Gempol · Pasuruan · Est. 1983</span>
+        </div>
+      </a>
+
+      <!-- Desktop Menu (1 baris, Profil State Aktif) -->
+      <ul class="hidden lg:flex items-center gap-7">
+        <li>
+          <a href="index.html" class="inline-flex flex-col items-center pt-2 pb-1.5 text-[15px] font-medium text-ink-muted hover:text-primary transition-colors">
+            <span>Beranda</span>
+            <span class="mt-1 w-6 h-0.5 rounded-full bg-transparent"></span>
+          </a>
+        </li>
+        <li>
+          <a href="profil.html" aria-current="page" class="inline-flex flex-col items-center pt-2 pb-1.5 text-[15px] font-semibold text-primary">
+            <span>Profil</span>
+            <span class="mt-1 w-6 h-0.5 rounded-full bg-primary"></span>
+          </a>
+        </li>
+        <li>
+          <a href="index.html#keunggulan" class="inline-flex flex-col items-center pt-2 pb-1.5 text-[15px] font-medium text-ink-muted hover:text-primary transition-colors">
+            <span>Akademik</span>
+            <span class="mt-1 w-6 h-0.5 rounded-full bg-transparent"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#peserta-didik" class="inline-flex flex-col items-center pt-2 pb-1.5 text-[15px] font-medium text-ink-muted hover:text-primary transition-colors">
+            <span>Kesiswaan</span>
+            <span class="mt-1 w-6 h-0.5 rounded-full bg-transparent"></span>
+          </a>
+        </li>
+        <li>
+          <a href="index.html#berita" class="inline-flex flex-col items-center pt-2 pb-1.5 text-[15px] font-medium text-ink-muted hover:text-primary transition-colors">
+            <span>Berita</span>
+            <span class="mt-1 w-6 h-0.5 rounded-full bg-transparent"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#tanya-ppdb" class="inline-flex flex-col items-center pt-2 pb-1.5 text-[15px] font-medium text-ink-muted hover:text-primary transition-colors">
+            <span>Kontak</span>
+            <span class="mt-1 w-6 h-0.5 rounded-full bg-transparent"></span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- Desktop CTA Accent "Info PPDB" (#tanya-ppdb) + Mobile Hamburger -->
+      <div class="flex items-center gap-3">
+        <a href="#tanya-ppdb" class="hidden lg:inline-flex items-center justify-center px-5 py-3 rounded-lg bg-accent hover:bg-accent-hover active:bg-accent-hover text-white text-sm font-semibold transition-colors focus:outline-none focus:shadow-focus-primary">
+          Info PPDB
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Buka menu navigasi" class="lg:hidden w-10 h-10 rounded-lg bg-background border border-border flex items-center justify-center text-ink-primary hover:bg-primary-soft hover:border-primary/40 transition-colors focus:outline-none focus:shadow-focus-primary">
+          <svg id="icon-menu-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="icon-menu-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Hamburger Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden border-t border-border bg-surface px-4 py-4 shadow-lg">
+      <ul class="flex flex-col gap-1">
+        <li>
+          <a href="index.html" class="block px-3 py-2.5 rounded-lg text-ink-muted hover:bg-background hover:text-primary font-medium text-[15px] transition-colors">Beranda</a>
+        </li>
+        <li>
+          <a href="profil.html" aria-current="page" class="flex items-center justify-between px-3 py-2.5 rounded-lg bg-primary-soft text-primary font-semibold text-[15px]">
+            <span>Profil</span>
+            <span class="w-2 h-2 rounded-full bg-primary"></span>
+          </a>
+        </li>
+        <li>
+          <a href="index.html#keunggulan" class="block px-3 py-2.5 rounded-lg text-ink-muted hover:bg-background hover:text-primary font-medium text-[15px] transition-colors">Akademik</a>
+        </li>
+        <li>
+          <a href="#peserta-didik" class="block px-3 py-2.5 rounded-lg text-ink-muted hover:bg-background hover:text-primary font-medium text-[15px] transition-colors">Kesiswaan</a>
+        </li>
+        <li>
+          <a href="index.html#berita" class="block px-3 py-2.5 rounded-lg text-ink-muted hover:bg-background hover:text-primary font-medium text-[15px] transition-colors">Berita</a>
+        </li>
+        <li>
+          <a href="#tanya-ppdb" class="block px-3 py-2.5 rounded-lg text-ink-muted hover:bg-background hover:text-primary font-medium text-[15px] transition-colors">Kontak</a>
+        </li>
+      </ul>
+      <div class="mt-4 pt-4 border-t border-border">
+        <a href="#tanya-ppdb" class="w-full inline-flex items-center justify-center px-5 py-3 rounded-lg bg-accent hover:bg-accent-hover text-white text-sm font-semibold transition-colors">
+          Info PPDB 2026/2027
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO BANNER (200px Mobile / 280px Desktop, Overlay #0A3622 75%) -->
+    <section class="relative w-full h-[200px] lg:h-[280px] flex items-center overflow-hidden bg-primary-hover">
+      <img
+        src="assets/images/gedung-sekolah.jpeg"
+        alt="Gedung dan Gerbang MTs NU Hasyim Asy'ari Gempol"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-[#0A3622]/75" aria-hidden="true"></div>
+
+      <div class="relative z-10 w-full max-w-[1200px] mx-auto px-4 lg:px-0 flex flex-col gap-2 lg:gap-3">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs lg:text-[13px]">
+          <a href="index.html" class="font-medium text-primary-soft/80 hover:text-white transition-colors">Beranda</a>
+          <span class="text-primary-soft/60" aria-hidden="true">/</span>
+          <span class="font-semibold text-accent">Profil Madrasah</span>
+        </nav>
+
+        <h1 class="font-serif font-bold text-[32px] leading-[40px] lg:text-[48px] lg:leading-[58px] tracking-[-0.01em] text-white">
+          Profil Madrasah
+        </h1>
+
+        <p class="text-[14px] leading-[21px] lg:text-[18px] lg:leading-[28px] text-primary-soft max-w-[760px]">
+          Mengenal sejarah, identitas resmi, peserta didik, dan lingkungan belajar MTs NU Hasyim Asy'ari Gempol
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION A: SEJARAH MADRASAH -->
+    <section id="sejarah" class="scroll-mt-20 lg:scroll-mt-24 py-9 lg:py-[72px] bg-background">
+      <div class="max-w-[1200px] mx-auto px-4 lg:px-0 flex flex-col gap-5 lg:gap-8">
+        <div class="flex flex-col gap-2">
+          <span class="text-xs font-semibold tracking-[0.08em] uppercase text-accent">A · SEJARAH MADRASAH</span>
+          <h2 class="font-serif font-semibold text-[24px] leading-[32px] lg:text-[32px] lg:leading-[42px] text-ink-primary">
+            Sejarah Pendirian &amp; Perjalanan Pengabdian
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-start">
+          <!-- Kiri: Narasi Sejarah -->
+          <article class="lg:col-span-7 bg-surface border border-border rounded-2xl p-5 sm:p-6 lg:p-8 shadow-card flex flex-col gap-4">
+            <h3 class="font-sans font-semibold text-[18px] leading-[26px] lg:text-[20px] lg:leading-[28px] text-primary">
+              Berakar dari Tradisi Keilmuan Ma'arif NU Sejak 1961
+            </h3>
+            <p class="text-[15px] leading-[24px] lg:text-base lg:leading-[26px] text-ink-muted">
+              MTs NU Hasyim Asy'ari didirikan pada tahun 1983 oleh Yayasan Pendidikan Ma'arif (YPM) Hasyim Asy'ari sebagai jawaban atas tuntutan masyarakat sekitar yang menginginkan adanya lembaga pendidikan setingkat sekolah menengah pertama yang agamis dan berhaluan Ahlussunnah wal Jama'ah.
+            </p>
+            <p class="text-[15px] leading-[24px] lg:text-base lg:leading-[26px] text-ink-muted">
+              Sebelumnya, YPM Hasyim Asy'ari telah berkecimpung di dunia pendidikan sejak tahun 1961 dengan mendirikan Madrasah Ibtidaiyah (MI) Hasyim Asy'ari. Sebagai bentuk pengembangan berkelanjutan setelah pendidikan dasar tersebut, yayasan berupaya membuka jenjang lanjutan dengan mendirikan MTs NU Hasyim Asy'ari.
+            </p>
+            <p class="text-[15px] leading-[24px] lg:text-base lg:leading-[26px] text-ink-muted">
+              Selama lebih dari empat dekade berdiri, MTs NU Hasyim Asy'ari terus mengabdikan diri di tengah masyarakat Gempol, Pasuruan dalam mencetak generasi yang unggul secara intelektual, santun dalam pergaulan, dan berakhlakul karimah.
+            </p>
+          </article>
+
+          <!-- Kanan: Vertical Timeline Visual (1961 -> 1983 -> Sekarang) -->
+          <aside class="lg:col-span-5 bg-surface border border-border rounded-2xl p-5 sm:p-6 lg:p-8 shadow-card flex flex-col gap-5">
+            <h3 class="font-sans font-semibold text-[18px] leading-[26px] lg:text-[20px] lg:leading-[28px] text-ink-primary">
+              Linimasa Tonggak Sejarah
+            </h3>
+
+            <ol class="flex flex-col">
+              <!-- 1961 -->
+              <li class="flex items-stretch gap-3.5 lg:gap-4">
+                <div class="flex flex-col items-center">
+                  <span class="w-[74px] lg:w-[78px] h-7 rounded-full bg-secondary text-white text-xs font-semibold inline-flex items-center justify-center shrink-0">1961</span>
+                  <span class="w-0.5 flex-1 bg-border my-1"></span>
+                </div>
+                <div class="pb-5 flex flex-col gap-1">
+                  <h4 class="text-[14px] lg:text-[15px] font-semibold text-ink-primary">Pendirian MI Hasyim Asy'ari</h4>
+                  <p class="text-xs leading-[18px] text-ink-muted">YPM Hasyim Asy'ari memulai kiprah pengabdian pendidikan dasar Islam di Tawangsari, Gempol.</p>
+                </div>
+              </li>
+
+              <!-- 1983 -->
+              <li class="flex items-stretch gap-3.5 lg:gap-4">
+                <div class="flex flex-col items-center">
+                  <span class="w-[74px] lg:w-[78px] h-7 rounded-full bg-primary text-white text-xs font-semibold inline-flex items-center justify-center shrink-0">1983</span>
+                  <span class="w-0.5 flex-1 bg-border my-1"></span>
+                </div>
+                <div class="pb-5 flex flex-col gap-1">
+                  <h4 class="text-[14px] lg:text-[15px] font-semibold text-ink-primary">Berdirinya MTs NU Hasyim Asy'ari</h4>
+                  <p class="text-xs leading-[18px] text-ink-muted">Pengembangan jenjang Tsanawiyah untuk memenuhi kebutuhan pendidikan menengah Islami masyarakat.</p>
+                </div>
+              </li>
+
+              <!-- Sekarang -->
+              <li class="flex items-start gap-3.5 lg:gap-4">
+                <div class="flex flex-col items-center">
+                  <span class="w-[74px] lg:w-[78px] h-7 rounded-full bg-accent text-white text-xs font-semibold inline-flex items-center justify-center shrink-0">Sekarang</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h4 class="text-[14px] lg:text-[15px] font-semibold text-ink-primary">Modern Academic Heritage</h4>
+                  <p class="text-xs leading-[18px] text-ink-muted">Terakreditasi B BAN-S/M (SK 2022) dengan kurikulum adaptif, literasi digital, dan pembinaan karakter.</p>
+                </div>
+              </li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION B: IDENTITAS MADRASAH -->
+    <section id="identitas" class="scroll-mt-20 lg:scroll-mt-24 py-9 lg:py-[72px] bg-surface border-y border-border">
+      <div class="max-w-[1200px] mx-auto px-4 lg:px-0 flex flex-col gap-5 lg:gap-8">
+        <div class="flex flex-col gap-2">
+          <span class="text-xs font-semibold tracking-[0.08em] uppercase text-accent">B · IDENTITAS RESMI</span>
+          <h2 class="font-serif font-semibold text-[24px] leading-[32px] lg:text-[32px] lg:leading-[42px] text-ink-primary">
+            Identitas Madrasah
+          </h2>
+        </div>
+
+        <!-- Card putih: 2 kolom sejajar di Desktop, list vertikal rapi di Mobile -->
+        <div class="bg-surface border border-border rounded-2xl px-5 py-2 md:p-8 shadow-card">
+          <dl class="grid grid-cols-1 md:grid-cols-2 md:gap-x-12">
+            <!-- Kolom 1 (Items 1-4) -->
+            <div class="flex flex-col divide-y divide-border">
+              <div class="py-3.5 md:py-4 flex flex-col md:flex-row md:items-start gap-1 md:gap-4">
+                <dt class="text-xs md:text-sm font-medium text-ink-muted md:w-[164px] shrink-0">Nama Lembaga</dt>
+                <dd class="text-[15px] font-semibold text-ink-primary">MTs NU Hasyim Asy'ari</dd>
+              </div>
+              <div class="py-3.5 md:py-4 flex flex-col md:flex-row md:items-start gap-1 md:gap-4">
+                <dt class="text-xs md:text-sm font-medium text-ink-muted md:w-[164px] shrink-0">Alamat</dt>
+                <dd class="text-[15px] font-semibold text-ink-primary">Jl. Akses Tol 60 A Tawangsari Kejapanan, Gempol, Pasuruan, Jawa Timur 67155</dd>
+              </div>
+              <div class="py-3.5 md:py-4 flex flex-col md:flex-row md:items-start gap-1 md:gap-4">
+                <dt class="text-xs md:text-sm font-medium text-ink-muted md:w-[164px] shrink-0">Telepon</dt>
+                <dd class="text-[15px] font-semibold text-ink-primary">0343-853942</dd>
+              </div>
+              <div class="py-3.5 md:py-4 flex flex-col md:flex-row md:items-start gap-1 md:gap-4 border-b border-border md:border-b-0">
+                <dt class="text-xs md:text-sm font-medium text-ink-muted md:w-[164px] shrink-0">Status</dt>
+                <dd class="text-[15px] font-semibold text-ink-primary">Swasta (Naungan Kementerian Agama)</dd>
+              </div>
+            </div>
+
+            <!-- Kolom 2 (Items 5-8) -->
+            <div class="flex flex-col divide-y divide-border">
+              <div class="py-3.5 md:py-4 flex flex-col md:flex-row md:items-start gap-1 md:gap-4">
+                <dt class="text-xs md:text-sm font-medium text-ink-muted md:w-[164px] shrink-0">Tahun Berdiri</dt>
+                <dd class="text-[15px] font-semibold text-ink-primary">1983</dd>
+              </div>
+              <div class="py-3.5 md:py-4 flex flex-col md:flex-row md:items-start gap-1 md:gap-4">
+                <dt class="text-xs md:text-sm font-medium text-ink-muted md:w-[164px] shrink-0">Status Tanah</dt>
+                <dd class="text-[15px] font-semibold text-ink-primary">Wakaf, Luas 1800 m²</dd>
+              </div>
+              <div class="py-3.5 md:py-4 flex flex-col md:flex-row md:items-start gap-1 md:gap-4">
+                <dt class="text-xs md:text-sm font-medium text-ink-muted md:w-[164px] shrink-0">Kepala Sekolah</dt>
+                <dd class="text-[15px] font-semibold text-ink-primary">Drs. H. Syamsul Huda</dd>
+              </div>
+              <div class="py-3.5 md:py-4 flex flex-col md:flex-row md:items-start gap-1.5 md:gap-4">
+                <dt class="text-xs md:text-sm font-medium text-ink-muted md:w-[164px] shrink-0">Status Akreditasi</dt>
+                <dd class="flex flex-wrap items-center gap-2.5">
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent-soft border border-accent text-status-warning text-xs font-semibold">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                    Terakreditasi B
+                  </span>
+                  <span class="text-sm font-semibold text-ink-primary">1392/BAN-SM/SK/2022</span>
+                </dd>
+              </div>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION C: KARAKTERISTIK & DATA PESERTA DIDIK -->
+    <section id="peserta-didik" class="scroll-mt-20 lg:scroll-mt-24 py-9 lg:py-[72px] bg-background">
+      <div class="max-w-[1200px] mx-auto px-4 lg:px-0 flex flex-col gap-5 lg:gap-8">
+        <div class="flex flex-col gap-2">
+          <span class="text-xs font-semibold tracking-[0.08em] uppercase text-accent">C · PESERTA DIDIK</span>
+          <h2 class="font-serif font-semibold text-[24px] leading-[32px] lg:text-[32px] lg:leading-[42px] text-ink-primary">
+            Karakteristik &amp; Data Peserta Didik
+          </h2>
+        </div>
+
+        <p class="max-w-[780px] text-[15px] leading-[24px] lg:text-[18px] lg:leading-[28px] text-ink-muted">
+          Setiap peserta didik memiliki bakat, kemampuan, dan pengalaman belajar yang unik. Madrasah merancang program pembinaan pada empat ranah — sosial, emosional, intelektual, dan fisik — dengan pembiasaan spiritual Islami sebagai payung besar, dilengkapi kegiatan ekstrakurikuler untuk menyalurkan minat dan bakat siswa.
+        </p>
+
+        <!-- 3 Mini Stat Cards (2+1 di Mobile, 3 Kolom di Desktop) -->
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 lg:gap-6">
+          <article class="bg-surface border border-border rounded-xl p-3.5 lg:p-6 shadow-card flex flex-col gap-3 lg:gap-4">
+            <div class="flex items-center justify-between gap-2">
+              <div class="w-9 h-9 lg:w-11 lg:h-11 rounded-lg bg-primary-soft flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4 lg:w-5 lg:h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-primary-soft text-primary text-[11px] lg:text-xs font-semibold">49,4%</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <p class="font-serif font-bold text-[19px] leading-[26px] lg:text-[32px] lg:leading-[40px] text-primary">39 Laki-laki</p>
+              <h3 class="text-sm lg:text-base font-semibold text-ink-primary">Peserta Didik Putra</h3>
+              <p class="text-xs text-ink-muted">Tersebar di jenjang kelas VII, VIII, dan IX.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface border border-border rounded-xl p-3.5 lg:p-6 shadow-card flex flex-col gap-3 lg:gap-4">
+            <div class="flex items-center justify-between gap-2">
+              <div class="w-9 h-9 lg:w-11 lg:h-11 rounded-lg bg-primary-soft flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4 lg:w-5 lg:h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-primary-soft text-primary text-[11px] lg:text-xs font-semibold">50,6%</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <p class="font-serif font-bold text-[19px] leading-[26px] lg:text-[32px] lg:leading-[40px] text-primary">40 Perempuan</p>
+              <h3 class="text-sm lg:text-base font-semibold text-ink-primary">Peserta Didik Putri</h3>
+              <p class="text-xs text-ink-muted">Aktif dalam program akademik &amp; keputrian.</p>
+            </div>
+          </article>
+
+          <article class="col-span-2 lg:col-span-1 bg-surface border border-border rounded-xl p-4 lg:p-6 shadow-card flex flex-col gap-3 lg:gap-4">
+            <div class="flex items-center justify-between gap-2">
+              <div class="w-9 h-9 lg:w-11 lg:h-11 rounded-lg bg-primary-soft flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4 lg:w-5 lg:h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-primary-soft text-primary text-[11px] lg:text-xs font-semibold">T.A. 2024/2025</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <p class="font-serif font-bold text-[22px] leading-[28px] lg:text-[32px] lg:leading-[40px] text-primary">79 Total Siswa</p>
+              <h3 class="text-sm lg:text-base font-semibold text-ink-primary">Total Peserta Didik Aktif</h3>
+              <p class="text-xs text-ink-muted">Terbagi merata dalam 3 rombongan belajar.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tabel Modern "Jumlah Siswa Tahun Pelajaran 2024/2025" -->
+        <div class="bg-surface border border-border rounded-xl shadow-card overflow-hidden">
+          <div class="px-4 py-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-1 bg-surface">
+            <h3 class="font-sans font-semibold text-[18px] leading-[26px] lg:text-[20px] lg:leading-[28px] text-ink-primary">
+              Jumlah Siswa Tahun Pelajaran 2024/2025
+            </h3>
+            <span class="text-xs text-ink-muted">Rekapitulasi 3 Rombongan Belajar</span>
+          </div>
+
+          <div class="w-full">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-primary text-white text-[13px] lg:text-sm font-semibold">
+                  <th scope="col" class="px-4 py-3 sm:px-6 sm:py-3.5">Kelas</th>
+                  <th scope="col" class="px-3 py-3 sm:px-6 sm:py-3.5 text-right w-14 sm:w-44">
+                    <span class="sm:hidden">L</span>
+                    <span class="hidden sm:inline">Laki-laki</span>
+                  </th>
+                  <th scope="col" class="px-3 py-3 sm:px-6 sm:py-3.5 text-right w-14 sm:w-44">
+                    <span class="sm:hidden">P</span>
+                    <span class="hidden sm:inline">Perempuan</span>
+                  </th>
+                  <th scope="col" class="px-4 py-3 sm:px-6 sm:py-3.5 text-right w-20 sm:w-44">
+                    <span class="sm:hidden">Total</span>
+                    <span class="hidden sm:inline">Jumlah</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="text-[13px] lg:text-sm text-ink-primary divide-y divide-border">
+                <tr class="bg-surface">
+                  <td class="px-4 py-3 sm:px-6 sm:py-3.5 font-semibold">Kelas VII</td>
+                  <td class="px-3 py-3 sm:px-6 sm:py-3.5 text-right">9</td>
+                  <td class="px-3 py-3 sm:px-6 sm:py-3.5 text-right">12</td>
+                  <td class="px-4 py-3 sm:px-6 sm:py-3.5 text-right font-semibold">21</td>
+                </tr>
+                <tr class="bg-background">
+                  <td class="px-4 py-3 sm:px-6 sm:py-3.5 font-semibold">Kelas VIII</td>
+                  <td class="px-3 py-3 sm:px-6 sm:py-3.5 text-right">17</td>
+                  <td class="px-3 py-3 sm:px-6 sm:py-3.5 text-right">14</td>
+                  <td class="px-4 py-3 sm:px-6 sm:py-3.5 text-right font-semibold">31</td>
+                </tr>
+                <tr class="bg-surface">
+                  <td class="px-4 py-3 sm:px-6 sm:py-3.5 font-semibold">Kelas IX</td>
+                  <td class="px-3 py-3 sm:px-6 sm:py-3.5 text-right">13</td>
+                  <td class="px-3 py-3 sm:px-6 sm:py-3.5 text-right">14</td>
+                  <td class="px-4 py-3 sm:px-6 sm:py-3.5 text-right font-semibold">27</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr class="bg-primary-soft border-t-[1.5px] border-primary text-[13px] lg:text-sm font-semibold text-primary">
+                  <td class="px-4 py-3.5 sm:px-6">Total</td>
+                  <td class="px-3 py-3.5 sm:px-6 text-right">39</td>
+                  <td class="px-3 py-3.5 sm:px-6 text-right">40</td>
+                  <td class="px-4 py-3.5 sm:px-6 text-right">79</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION D: KONTEKS SOSIAL BUDAYA & LINGKUNGAN -->
+    <section id="lingkungan" class="py-9 lg:py-[72px] bg-surface border-y border-border">
+      <div class="max-w-[1200px] mx-auto px-4 lg:px-0 flex flex-col gap-5 lg:gap-8">
+        <div class="flex flex-col gap-2">
+          <span class="text-xs font-semibold tracking-[0.08em] uppercase text-accent">D · KONTEKS SOSIAL &amp; LINGKUNGAN</span>
+          <h2 class="font-serif font-semibold text-[24px] leading-[32px] lg:text-[32px] lg:leading-[42px] text-ink-primary">
+            Konteks Sosial Budaya &amp; Lingkungan Madrasah
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 lg:gap-6">
+          <article class="bg-background border border-border rounded-xl p-5 lg:p-7 flex flex-col gap-3.5">
+            <div class="w-10 h-10 lg:w-11 lg:h-11 rounded-lg bg-primary-soft flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <h3 class="font-sans font-semibold text-[18px] leading-[26px] lg:text-[20px] lg:leading-[28px] text-ink-primary">
+              Lokasi Strategis &amp; Nyaman
+            </h3>
+            <p class="text-[15px] leading-[24px] lg:text-base lg:leading-[26px] text-ink-muted">
+              Terletak di Jl. Akses Tol 60 A Tawangsari, Kejapanan, Gempol di tengah permukiman penduduk dengan tata letak bangunan yang tenang dan mendukung kenyamanan belajar.
+            </p>
+          </article>
+
+          <article class="bg-background border border-border rounded-xl p-5 lg:p-7 flex flex-col gap-3.5">
+            <div class="w-10 h-10 lg:w-11 lg:h-11 rounded-lg bg-primary-soft flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+            </div>
+            <h3 class="font-sans font-semibold text-[18px] leading-[26px] lg:text-[20px] lg:leading-[28px] text-ink-primary">
+              Pembentukan Karakter di Lingkungan Industri
+            </h3>
+            <p class="text-[15px] leading-[24px] lg:text-base lg:leading-[26px] text-ink-muted">
+              Berada di kawasan industri Pasuruan, madrasah berperan aktif membentengi karakter siswa melalui penguatan adab, kegiatan keagamaan, dan pendampingan intensif.
+            </p>
+          </article>
+
+          <article class="bg-background border border-border rounded-xl p-5 lg:p-7 flex flex-col gap-3.5">
+            <div class="w-10 h-10 lg:w-11 lg:h-11 rounded-lg bg-primary-soft flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="font-sans font-semibold text-[18px] leading-[26px] lg:text-[20px] lg:leading-[28px] text-ink-primary">
+              Kolaborasi Wali Murid &amp; Masyarakat
+            </h3>
+            <p class="text-[15px] leading-[24px] lg:text-base lg:leading-[26px] text-ink-muted">
+              Melibatkan wali murid sebagai pemangku kepentingan dan warga sekitar madrasah demi terciptanya ekosistem pendidikan yang kondusif, aman, dan saling mendukung.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION FORM: "TANYA SEPUTAR PROFIL & PPDB" (#tanya-ppdb) -->
+    <section id="tanya-ppdb" class="scroll-mt-20 lg:scroll-mt-24 py-9 lg:py-[72px] bg-background">
+      <div class="max-w-[1200px] mx-auto px-4 lg:px-0 flex flex-col gap-5 lg:gap-8">
+        <div class="flex flex-col gap-2 max-w-[760px]">
+          <span class="text-xs font-semibold tracking-[0.08em] uppercase text-accent">LAYANAN INFORMASI</span>
+          <h2 class="font-serif font-semibold text-[24px] leading-[32px] lg:text-[32px] lg:leading-[42px] text-ink-primary">
+            Tanya Seputar Profil &amp; PPDB
+          </h2>
+          <p class="text-[15px] leading-[24px] lg:text-base lg:leading-[26px] text-ink-muted">
+            Punya pertanyaan mengenai sejarah, program pembelajaran, atau pendaftaran peserta didik baru? Hubungi sekretariat kami melalui formulir di bawah ini.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-start">
+          <!-- Info Kontak Ringkas (#0F5132) -->
+          <aside class="lg:col-span-4 bg-primary text-white rounded-2xl p-5 sm:p-6 lg:p-8 shadow-card flex flex-col gap-5">
+            <div class="flex flex-col gap-2">
+              <h3 class="font-sans font-semibold text-[18px] lg:text-[20px] text-white">Sekretariat MTs NU Hasyim Asy'ari</h3>
+              <p class="text-sm text-primary-soft/90 leading-relaxed">
+                Tim admin &amp; panitia PPDB siap membantu memberikan informasi resmi madrasah.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-4">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div class="flex flex-col">
+                  <span class="text-xs text-primary-soft/75">WhatsApp &amp; Telepon</span>
+                  <span class="text-sm font-semibold text-white">0853-3101-8090 / 0343-853942</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div class="flex flex-col">
+                  <span class="text-xs text-primary-soft/75">Email Madrasah</span>
+                  <span class="text-sm font-semibold text-white">info@mtshasta.sch.id</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div class="flex flex-col">
+                  <span class="text-xs text-primary-soft/75">Alamat Kampus</span>
+                  <span class="text-sm font-semibold text-white">Jl. Akses Tol 60 A Tawangsari, Kejapanan, Gempol, Pasuruan 67155</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div class="flex flex-col">
+                  <span class="text-xs text-primary-soft/75">Jam Pelayanan</span>
+                  <span class="text-sm font-semibold text-white">Senin – Sabtu · 07.00 – 14.00 WIB</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Form Card Putih (UI Guide Input Form Component Set) -->
+          <div class="lg:col-span-8 bg-surface border border-border rounded-2xl p-5 sm:p-6 lg:p-8 shadow-card">
+            <!-- Notification Sukses -->
+            <div id="form-success-banner" role="status" aria-live="polite" class="hidden mb-6 p-4 rounded-xl bg-status-success-soft border border-status-success/40 flex flex-col gap-3">
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 rounded-full bg-status-success text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <p class="text-sm font-semibold text-primary-hover">Pertanyaan Berhasil Dikirim!</p>
+                  <p id="form-success-detail" class="text-xs sm:text-sm text-ink-primary leading-relaxed"></p>
+                </div>
+              </div>
+              <div class="pl-11">
+                <a id="form-wa-direct" href="https://wa.me/6285331018090" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline">
+                  Lanjutkan kirim langsung via WhatsApp Sekretariat →
+                </a>
+              </div>
+            </div>
+
+            <form id="ppdb-inquiry-form" novalidate class="flex flex-col gap-5">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Text Field: Nama Lengkap -->
+                <div class="flex flex-col gap-1.5">
+                  <label for="input-nama" class="text-sm font-medium text-ink-primary">
+                    Nama Lengkap <span class="text-status-error">*</span>
+                  </label>
+                  <input
+                    id="input-nama"
+                    name="nama"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Masukkan nama lengkap Anda"
+                    class="w-full h-11 px-3.5 rounded-lg bg-surface border border-border text-sm text-ink-primary placeholder:text-ink-muted/70 focus:outline-none focus:border-primary focus:shadow-focus-primary transition-colors"
+                  />
+                  <p id="helper-nama" class="text-xs text-ink-muted">Nama wali murid atau calon peserta didik</p>
+                  <p id="error-nama" class="hidden text-xs font-medium text-status-error" role="alert"></p>
+                </div>
+
+                <!-- Text Field: Nomor WhatsApp -->
+                <div class="flex flex-col gap-1.5">
+                  <label for="input-wa" class="text-sm font-medium text-ink-primary">
+                    Nomor WhatsApp <span class="text-status-error">*</span>
+                  </label>
+                  <input
+                    id="input-wa"
+                    name="wa"
+                    type="tel"
+                    autocomplete="tel"
+                    placeholder="08xx-xxxx-xxxx"
+                    class="w-full h-11 px-3.5 rounded-lg bg-surface border border-border text-sm text-ink-primary placeholder:text-ink-muted/70 focus:outline-none focus:border-primary focus:shadow-focus-primary transition-colors"
+                  />
+                  <p id="helper-wa" class="text-xs text-ink-muted">Nomor aktif untuk balasan informasi</p>
+                  <p id="error-wa" class="hidden text-xs font-medium text-status-error" role="alert"></p>
+                </div>
+              </div>
+
+              <!-- Dropdown / Select: Kategori Pertanyaan -->
+              <div class="flex flex-col gap-1.5">
+                <label for="input-kategori" class="text-sm font-medium text-ink-primary">
+                  Kategori Pertanyaan <span class="text-status-error">*</span>
+                </label>
+                <div class="relative">
+                  <select
+                    id="input-kategori"
+                    name="kategori"
+                    class="w-full h-11 pl-3.5 pr-10 rounded-lg bg-surface border border-border text-sm text-ink-primary appearance-none focus:outline-none focus:border-primary focus:shadow-focus-primary transition-colors"
+                  >
+                    <option value="">Pilih kategori pertanyaan...</option>
+                    <option value="ppdb">Informasi PPDB 2026/2027</option>
+                    <option value="profil">Profil &amp; Sejarah Madrasah</option>
+                    <option value="kurikulum">Kurikulum &amp; Program Belajar</option>
+                    <option value="kesiswaan">Kesiswaan &amp; Ekstrakurikuler</option>
+                    <option value="administrasi">Administrasi &amp; Pindahan</option>
+                  </select>
+                  <svg class="w-4 h-4 text-ink-muted pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"/>
+                  </svg>
+                </div>
+                <p id="helper-kategori" class="text-xs text-ink-muted">PPDB, Profil &amp; Sejarah, Kurikulum, atau Administrasi</p>
+                <p id="error-kategori" class="hidden text-xs font-medium text-status-error" role="alert"></p>
+              </div>
+
+              <!-- Text Area: Pesan -->
+              <div class="flex flex-col gap-1.5">
+                <label for="input-pesan" class="text-sm font-medium text-ink-primary">
+                  Pesan <span class="text-status-error">*</span>
+                </label>
+                <textarea
+                  id="input-pesan"
+                  name="pesan"
+                  rows="4"
+                  placeholder="Tuliskan pertanyaan Anda seputar profil madrasah atau jadwal PPDB 2026/2027..."
+                  class="w-full min-h-[96px] p-3.5 rounded-lg bg-surface border border-border text-sm text-ink-primary placeholder:text-ink-muted/70 focus:outline-none focus:border-primary focus:shadow-focus-primary transition-colors resize-y"
+                ></textarea>
+                <p id="helper-pesan" class="text-xs text-ink-muted">Sampaikan pertanyaan secara jelas (minimal 10 karakter)</p>
+                <p id="error-pesan" class="hidden text-xs font-medium text-status-error" role="alert"></p>
+              </div>
+
+              <!-- Checkbox Persetujuan -->
+              <div id="checkbox-wrap-setuju" class="rounded-lg border border-border bg-surface p-3.5 transition-colors">
+                <label for="input-setuju" class="flex items-start gap-3 cursor-pointer">
+                  <input
+                    id="input-setuju"
+                    name="setuju"
+                    type="checkbox"
+                    class="mt-0.5 w-5 h-5 rounded border-[1.5px] border-border accent-[#0F5132] focus:outline-none focus:shadow-focus-primary shrink-0 cursor-pointer"
+                  />
+                  <span class="flex flex-col gap-0.5">
+                    <span class="text-sm font-medium text-ink-primary leading-snug">
+                      Saya menyetujui pengiriman data untuk layanan informasi MTs NU Hasyim Asy'ari
+                    </span>
+                    <span id="helper-setuju" class="text-xs text-ink-muted">Data dijaga kerahasiaannya oleh pihak madrasah</span>
+                    <span id="error-setuju" class="hidden text-xs font-medium text-status-error" role="alert"></span>
+                  </span>
+                </label>
+              </div>
+
+              <!-- Submit Button Primary -->
+              <div class="flex justify-end pt-1">
+                <button
+                  type="submit"
+                  class="w-full sm:w-auto inline-flex items-center justify-center px-5 py-3 rounded-lg bg-primary hover:bg-primary-hover active:bg-primary-active text-white text-sm font-semibold transition-colors focus:outline-none focus:shadow-focus-primary"
+                >
+                  Kirim Pertanyaan
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER 4 KOLOM (#0A3622) — Identik dengan Homepage -->
+  <footer class="bg-primary-hover text-primary-soft pt-10 pb-7 lg:pt-16 lg:pb-8">
+    <div class="max-w-[1200px] mx-auto px-4 lg:px-0 flex flex-col gap-8 lg:gap-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
+        <!-- Col 1: Sekretariat -->
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <a href="index.html" class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-[10px] bg-primary-soft flex items-center justify-center shrink-0">
+              <svg class="w-7 h-7" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M14 2l3.1 4.1 5.1-.3.3 5.1L26.6 14l-4.1 3.1.3 5.1-5.1.3L14 26.6l-3.1-4.1-5.1.3-.3-5.1L1.4 14l4.1-3.1-.3-5.1 5.1-.3L14 2z" stroke="#D97706" stroke-width="1.6" fill="#ECF7F1"/>
+                <path d="M8.5 10.5c2 0 4 .7 5.5 2 1.5-1.3 3.5-2 5.5-2v8c-2 0-4 .7-5.5 2-1.5-1.3-3.5-2-5.5-2v-8z" fill="#0A3622"/>
+              </svg>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-serif font-bold text-[18px] leading-tight text-white">MTs NU Hasyim Asy'ari</span>
+              <span class="text-[11px] font-medium text-primary-soft/85 leading-tight">Gempol · Pasuruan · Est. 1983</span>
+            </div>
+          </a>
+          <p class="text-[14px] leading-[22px] text-primary-soft/85">
+            Membentuk generasi unggul, santun, kreatif, dan berakhlakul karimah sebagai tanggung jawab memajukan negeri melalui pendidikan sejak 1983.
+          </p>
+          <ul class="flex flex-col gap-2.5 text-[13px] text-primary-soft/90">
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-accent mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Jl. Akses Tol 60 A, Tawangsari, Kejapanan, Gempol, Pasuruan 67155</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>Telp. 0343-853942 · WA: 0853-3101-8090</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>info@mtshasta.sch.id</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Col 2: Link Sinfo -->
+        <div class="lg:col-span-3 flex flex-col gap-3.5">
+          <h3 class="text-[15px] font-semibold text-white">Link Sinfo</h3>
+          <ul class="flex flex-col gap-2.5 text-sm text-primary-soft/85">
+            <li><a href="https://emis.kemenag.go.id/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">EMIS Madrasah</a></li>
+            <li><a href="#identitas" class="hover:text-white transition-colors">Garuda CBT</a></li>
+            <li><a href="https://rdm.kemenag.go.id/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Rapor Digital (RDM)</a></li>
+            <li><a href="index.html#keunggulan" class="hover:text-white transition-colors">Portal Akademik</a></li>
+            <li><a href="#tanya-ppdb" class="hover:text-white transition-colors">Info PPDB 2026/2027</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Arsip -->
+        <div class="lg:col-span-2 flex flex-col gap-3.5">
+          <h3 class="text-[15px] font-semibold text-white">Arsip</h3>
+          <ul class="flex flex-col gap-2.5 text-sm text-primary-soft/85">
+            <li><a href="index.html#berita" class="hover:text-white transition-colors">November 2024</a></li>
+            <li><a href="index.html#berita" class="hover:text-white transition-colors">Oktober 2024</a></li>
+            <li><a href="index.html#berita" class="hover:text-white transition-colors">September 2024</a></li>
+            <li><a href="index.html#berita" class="hover:text-white transition-colors">Berita Kesiswaan</a></li>
+            <li><a href="index.html#berita" class="hover:text-white transition-colors">Agenda Madrasah</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Tautan Cepat -->
+        <div class="lg:col-span-3 flex flex-col items-start gap-3.5">
+          <h3 class="text-[15px] font-semibold text-white">Tautan Cepat</h3>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent-soft border border-accent text-status-warning text-xs font-semibold">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            Terakreditasi B
+          </span>
+          <ul class="flex flex-col gap-2.5 text-sm text-primary-soft/85">
+            <li><a href="index.html" class="hover:text-white transition-colors">Beranda</a></li>
+            <li><a href="profil.html" class="hover:text-white transition-colors">Profil Madrasah</a></li>
+            <li><a href="#peserta-didik" class="hover:text-white transition-colors">Data Peserta Didik</a></li>
+            <li><a href="#tanya-ppdb" class="hover:text-white transition-colors">Formulir PPDB &amp; Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="pt-6 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[13px] text-primary-soft/75">
+        <p>© 2026 MTs NU Hasyim Asy'ari Gempol. Hak Cipta Dilindungi.</p>
+        <p class="font-medium">Lembaga Pendidikan Ma'arif NU · Kab. Pasuruan</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
